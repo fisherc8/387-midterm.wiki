@@ -37,6 +37,7 @@ As mentioned earlier, I started this project by referencing Sunfounder’s LCD t
 …the usual challenges of displaying text on an LCD becomes a simple matter of calling the appropriate command. This project utilizes `.home()`, `.clear()`, `.print()`, and `.setCursor()` to name a few. Apart from this library, no code was directly copied for the purpose of controlling the display module. However, code for controlling the rotary encoder was taken from 2 sources.
 
 Reading the direction change of the rotary encoder was handled by code found in another one of [Sunfounder’s tutorials](http://www.sunfounder.com/index.php?c=case_incs&a=detail_&id=102&name=super%20kit).  In this code you’ll find a getEncoderTurn() function, which returns an int value representing the turn of the rotary encoder’s knob:
+
 	int getEncoderTurn(void)
 	{
 	  static int oldA = HIGH;
@@ -58,6 +59,7 @@ Reading the direction change of the rotary encoder was handled by code found in 
 	}
 
 On top of turning the knob, the encoder also acts as a pushbutton. Since my understanding of button implementation in software was a little rusty, I also referenced a tutorial in [Arduino’s learning page](https://www.arduino.cc/en/Tutorial/Button). This code allowed me to use a somewhat sophisticated implementation of button logic. It’s primary advantages are a software-based debounce, and implementing logic **once** for each button press (instead of infinite looping while the button is in the HIGH state). The primary function of this code can be seen below:
+
 	void loop() {
 	  // read the state of the pushbutton value:
 	  buttonState = digitalRead(buttonPin);
@@ -77,6 +79,7 @@ This concludes my beginning resources for this project. Essentially,  this allow
 
 ### Modifying the Design
 With the liquid crystal library at hand, the next major step was to give the user the ability to cycle through 10 digits, 0 - 9, using the turn of the rotary encoder. By calling getEncoderTurn(), we can get a positive or negative integer that can be used to “update” the current value of the digit selection. And at each loop of the code, this value is updated, printed to the LCD, and the cursor is set back to the current position being entered:
+
 	int change = getEncoderTurn();
 	encoderVal = encoderVal + change;
 	if (encoderVal == 10)
@@ -91,6 +94,7 @@ With the liquid crystal library at hand, the next major step was to give the use
 	lcd.setCursor(n, 1); 
 
 Next, the button logic was used to store the value of that digit into an integer array, and then increment the value of “n” (which is the variable used to control the length of the password and which digit is being entered):
+
 	if (buttonState != lastButtonState) {
 	if (digitalRead(swPin) == LOW) {
 	  lcd.noCursor();
