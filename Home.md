@@ -131,9 +131,11 @@ Electrical Components
 * [http://www.amazon.com/SunFounder-Project-Starter-Arduino-Mega2560/dp/B00D9NQDAG/ref=sr\_1\_1?ie=UTF8&qid=1457652432&sr=8-1&keywords=sunfounder+arduino+kit](http://www.amazon.com/SunFounder-Project-Starter-Arduino-Mega2560/dp/B00D9NQDAG/ref=sr_1_1?ie=UTF8&qid=1457652432&sr=8-1&keywords=sunfounder+arduino+kit)(3/10/2016)
 
 Referenced
+
 1. [http://www.sunfounder.com/index.php?c=case\_incs&a=detail\_&id=96&name=super%20kit](http://www.sunfounder.com/index.php?c=case_incs&a=detail_&id=96&name=super%20kit) (2/20/2016)
 
 Cited
+
 1. [https://www.arduino.cc/en/Reference/LiquidCrystal](https://www.arduino.cc/en/Reference/LiquidCrystal) (2/20/2016)
 2. [http://www.sunfounder.com/index.php?c=case\_incs&a=detail\_&id=102&name=super%20kit](http://www.sunfounder.com/index.php?c=case_incs&a=detail_&id=102&name=super%20kit) (2/28/2016)
 3. [https://www.arduino.cc/en/Tutorial/Button](https://www.arduino.cc/en/Tutorial/Button) (2/29/2016)
