@@ -1,4 +1,7 @@
 # ECE 387 Midterm: An LCD that understands you
+
+![GIF](http://i864.photobucket.com/albums/ab205/WhiteTurkey/2016-03-11%2021_58_24_zpso3u8rldi.gif)
+
 ### Introduction
 Liquid crystal displays aren’t that complex. Most people just attach them to the rest of their project, have it display the temperature or something. So why would someone pick an LCD module as the sole focus of a project? Because having an LCD tell you something is only a small part of its potential. It’s a one way conversation. Instead, this project demonstrates a scenario that requires the user to communicate with the system in a more complex fashion. So not only is the LCD printing some text for you to read, but also giving you a tool, making it easy to input information into the embedded system. This is LCD password verification module.
 
@@ -23,11 +26,11 @@ Before getting into the code, I’m also going to briefly run through the differ
 
 Of course there’s also a matter of connecting the rotary encoder, which will be used to select  the digits of our password. It has 2 pins for power (use 5 V) and 3 data pins, connected to the remaining  vacant digital inputs on the uno board. Obviously this can all be a little hard to picture, so I’ve also included a wiring diagram for my setup (Figure 1).
 
-![Figure 1](http://i864.photobucket.com/albums/ab205/WhiteTurkey/387%20Midterm_bb_zpsmyzj2mwq.jpg "Wiring Diagram")
+![Figure 1](http://i864.photobucket.com/albums/ab205/WhiteTurkey/387%20Midterm_bb_zpsmyzj2mwq.jpg "Figure 1: Wiring Diagram")
 
 You will notice that there’s also a pushbutton wired into this schematic. While it is not currently being utilized in the latest version of this project, I do have future plans for incorporating this piece into the software for added functionality, so I’ve included it in this wiring diagram.  You can also reference the more detailed schematic in Figure 2.
 
-![Figure 2](http://i864.photobucket.com/albums/ab205/WhiteTurkey/387%20Midterm_schem%20wire_zpsbjeatlco.jpg "Schematic")
+![Figure 2](http://i864.photobucket.com/albums/ab205/WhiteTurkey/387%20Midterm_schem%20wire_zpsbjeatlco.jpg "Figure 2: Schematic")
 
 ### Starter Stuff (Software)
 As mentioned earlier, I started this project by referencing Sunfounder’s LCD tutorial (Reference 1). And while it was a good learning resource, most of the code was used to implement scrolling text. However it did lead me to [Arduino’s Liquid Crystal Library](https://www.arduino.cc/en/Reference/LiquidCrystal). This library was an invaluable source for this project, and the majority of my “starter code”. After initializing the pins being used to control the LCD:
